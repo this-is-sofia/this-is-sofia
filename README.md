@@ -8,4 +8,4 @@ I am a PhD researcher working on causality. If you are here, you probably had a 
 
 - Faltenbacher, S., Reisach, A. G., Park, J. & Runge, J. Time in causal spaces. *Under review*.
 - Wahl, J., Faltenbacher, S., Heger, T., Carroll, T., Bernard-Verdier, M., Perng, W. & Laubach, Z. M. Demystifying graphical and structural causal modeling in ecology and evolutionary biology. *Under review*.
-- Faltenbacher, S., Wahl, J., Herman, R. & Runge, J. How PC-based methods err: [Towards better reporting of assumption violations and small sample errors](https://proceedings.mlr.press/v337/faltenbacher26a.html). *UAI 2026, Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence*.
+- Faltenbacher, S., Wahl, J., Herman, R. & Runge, J. [How PC-based methods err: Towards better reporting of assumption violations and small sample errors](https://proceedings.mlr.press/v337/faltenbacher26a.html). *UAI 2026, Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence*.
